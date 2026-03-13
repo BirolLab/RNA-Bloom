@@ -6,12 +6,12 @@ package:
   version: {{ version }}
 
 source:
-  url: https://github.com/bcgsc/RNA-Bloom/releases/download/v{{ version }}/{{ name }}_v{{ version }}.tar.gz
+  url: https://github.com/BirolLab/RNA-Bloom/releases/download/v{{ version }}/{{ name }}_v{{ version }}.tar.gz
   sha256: 6a29f48be4b3959996928686f53b0a43fd44801cdd606da3bc82047068d6efbb
 
 build:
   noarch: generic
-  number: 0
+  number: 1
 
 requirements:
   run:
@@ -25,12 +25,12 @@ test:
     - rnabloom --version | grep {{ version }}
 
 about:
-  home: https://github.com/bcgsc/RNA-Bloom
+  home: https://github.com/BirolLab/RNA-Bloom
   license: GPL-3.0
   license_file: LICENSE
   summary: Java tool for RNA-seq assembly
   description: >- 
     RNA-Bloom is a lightweight reference-free transcript sequence assembly tool
     for short reads and nanopore reads.
-  dev_url: https://github.com/bcgsc/RNA-Bloom
-  doc_url: https://github.com/bcgsc/RNA-Bloom/blob/master/README.md
+  dev_url: https://github.com/BirolLab/RNA-Bloom
+  doc_url: https://github.com/BirolLab/RNA-Bloom/blob/master/README.md

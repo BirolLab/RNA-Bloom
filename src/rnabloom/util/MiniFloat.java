@@ -20,7 +20,7 @@ import static java.lang.Math.random;
 import static java.lang.Math.scalb;
 
 /**
- * Based on https://github.com/bcgsc/abyss/blob/master/LogKmerCount/plc.h
+ * Based on https://github.com/BirolLab/abyss/blob/master/LogKmerCount/plc.h
  * @author Ka Ming Nip
  */
 public class MiniFloat {
