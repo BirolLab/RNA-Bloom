@@ -1,5 +1,5 @@
-[![Release](https://img.shields.io/github/v/release/bcgsc/RNA-Bloom?include_prereleases)](https://github.com/bcgsc/RNA-Bloom/releases)
-[![Downloads](https://img.shields.io/github/downloads/bcgsc/RNA-Bloom/total?logo=github)](https://github.com/bcgsc/RNA-Bloom/releases)
+[![Release](https://img.shields.io/github/v/release/BirolLab/RNA-Bloom?include_prereleases)](https://github.com/BirolLab/RNA-Bloom/releases)
+[![Downloads](https://img.shields.io/github/downloads/BirolLab/RNA-Bloom/total?logo=github)](https://github.com/BirolLab/RNA-Bloom/releases)
 [![Conda](https://img.shields.io/conda/dn/bioconda/rnabloom?label=Conda)](https://anaconda.org/bioconda/rnabloom)
 
 <p align="center">
@@ -27,7 +27,7 @@ Written by [Ka Ming Nip](mailto:kmnip@bcgsc.ca) :email:
 | :-------------------------------------------------- | :------------ | :----------- |
 | [minimap2](https://github.com/lh3/minimap2) >=2.22  | required      | required     |
 | [Racon](https://github.com/lbcb-sci/racon)          | not used      | required     |
-| [ntCard](https://github.com/bcgsc/ntCard) >=1.2.1   | required      | required     |
+| [ntCard](https://github.com/BirolLab/ntCard) >=1.2.1   | required      | required     |
 
 :warning: Their executables must be accessible from your `PATH`!
 
@@ -47,7 +47,7 @@ mamba install -c bioconda rnabloom
 All dependent software (listed above) will be installed. RNA-Bloom can be run as `rnabloom ...`
 
 ### (B) download from GitHub: 
-1. Download the binary tarball `rnabloom_vX.X.X.tar.gz` from the [releases](https://github.com/bcgsc/RNA-Bloom/releases) section.
+1. Download the binary tarball `rnabloom_vX.X.X.tar.gz` from the [releases](https://github.com/BirolLab/RNA-Bloom/releases) section.
 2. Extract the downloaded tarball with the command:
 ```
 tar -zxf rnabloom_vX.X.X.tar.gz
